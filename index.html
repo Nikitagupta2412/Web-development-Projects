@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>
+            "The Byte"
+        </h1>
+        <p>
+            South indian , Chinese , italian , North indian
+        </p>
+        <nav>
+            <a href="#menu">view Menu</a>
+            <a href="#reserve">Book a table</a>      
+        </nav>
+        <section id="menu">
+            <h2>Our menu</h2>
+            <main>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Dish name</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Main course</td>
+                            <td>Truffle Pasta</td>
+                            <td>handmade Fettuccine with black truffle cream.</td>
+                            <td>18 dollars</td>
+                        </tr>
+                        <tr>
+                            <td>Margheritta pizza</td>
+                            <td>Fresh mozeralla , cheese , olives etc</td>
+                            <td>14 dollars</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"><strong>Chef's special combo:</strong>Pasta+Drink+dessert</td>
+                            <td>25 dollars</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </section>
+        <section id="reserve">
+            <h2>Book a table</h2>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Contact information</legend>
+                    <p>
+                        <label for="fullname"> Full name:</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="enter name" required>
+                    </p>
+                    <p>
+                        <label for="email">  Email id :</label><br>
+                        <input type="email" id="email" name="email" placeholder="enter email id " required>
+
+                    </p>
+                    <p>
+                        <label for="Contact no"> Contact no:</label><br>
+                        <input type="tel" id="Contact no" name="Contact no" placeholder="enter Contact no" required>
+
+                    </p>
+                    <br>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Reservation details
+                    </legend>
+                    <p>
+                        <label for="res date">Date:</label><br>
+                        <input type="date" id="res date" name="res date" placeholder="Enter you preferred date" required>
+                    </p>
+                    <p>
+                        <label for="res time">Time:</label><br>
+                        <input type="time" id="res time" name="res time" placeholder="Enter you preferred time" required>
+                    </p>
+                    <p>
+                         <label for="Guests"> NO of guests :</label><br>
+                         <input type="int" id="Guests" name="Guests" placeholder="Enter the no of guests">                         
+                    </p>
+                </fieldset>
+                <br>
+                <button type="submit">submit reservatiion</button>
+            </form>
+        </section>
+    </header>
+    
+</body>
+</html>
